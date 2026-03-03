@@ -25,8 +25,8 @@ const Projects: React.FC = () => {
     <section className="projects" id="projects">
       <div className="container">
         <div className="projects-header">
-          <h2 class="section-title">Featured Work</h2>
-          <p class="section-subtitle">Showcasing key projects that demonstrate technical expertise in architecture and UI</p>
+          <h2 className="section-title">Featured Work</h2>
+          <p className="section-subtitle">Showcasing key projects that demonstrate technical expertise in architecture and UI</p>
         </div>
         <div className="projects-grid">
           {projects.map((project, index) => (

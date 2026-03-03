@@ -14,9 +14,8 @@ const About: React.FC = () => {
           <div className="about-text">
             <h2 className="section-title">About Me</h2>
             <p>
-              I am a <strong>Junior Software Developer</strong>, deeply engaged in the development of the{" "}
-              <strong>Examination Board Management System</strong>. Based in Bhopal, MP, I focus on building robust and scalable applications using a
-              modern full-stack approach.
+              I am a <strong>Junior Software Developer</strong>, deeply engaged in building enterprise-grade software solutions. Based in Bhopal, MP,
+              I focus on building robust and scalable applications using a modern full-stack approach.
             </p>
             <p>
               My academic foundation includes a BCA from <strong>Makhanlal Chaturvedi University</strong>, and I am currently pursuing my MCA from the
